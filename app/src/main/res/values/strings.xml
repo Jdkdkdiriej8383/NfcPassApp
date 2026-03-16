@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NFC Pass</string>
+    <string name="service_name">Virtual Access Card</string>
+    <string name="category">Access</string>
+</resources>

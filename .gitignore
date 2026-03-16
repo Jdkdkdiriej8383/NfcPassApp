@@ -1,0 +1,32 @@
+# .gitignore
+
+# Gradle
+.gradle/
+/build/
+/app/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Keystore
+*.jks
+*.keystore
+
+# Android Studio
+.DS_Store
+.idea/
+*.iml
+captures/
+.studio/
+
+# Logs
+*.log
+
+# Built application files
+*.apk
+*.ap_
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
